@@ -3,13 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ArborMetrix Website</title>
+    <meta name="description" content="Responsive landing page concept for a healthcare data-analytics platform.">
+    <title>ArborMetrix — Landing Page Concept</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
     <nav class="navbar">
         <div class="navbar__container">
-            <a href="/" id="navbar__logo">ArborMetrix</a>
+            <a href="#" id="navbar__logo">ArborMetrix</a>
             <div class="navbar__toggle" id="mobile-menu">
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -17,16 +20,16 @@
             </div>
             <ul class="navbar__menu">
                 <li class="navbar__item">
-                    <a href="/" class="navbar__links"> Home </a>
+                    <a href="#" class="navbar__links"> Home </a>
                 </li>
                 <li class="navbar__item">
-                    <a href="/tech.html" class="navbar__links"> Solutions </a>
+                    <a href="#services" class="navbar__links"> Solutions </a>
                 </li>
                 <li class="navbar__item">
-                    <a href="/products.html" class="navbar__links"> About Us </a>
+                    <a href="#footer" class="navbar__links"> About Us </a>
                 </li>
                 <li class="navbar_item navbar__btn">
-                    <a href="/" class="button"> Sign Up </a>
+                    <a href="#" class="button"> Sign Up </a>
                 </li>
             </ul>
         </div>
@@ -36,58 +39,65 @@
         <div class="main__container">
             <div class="main__content">
                 <h1>DATA.ANALYTICS.IMPACT</h1>
-                <h2>Quality Improvment Just Got Easier</h2>
-                <p>Your Technology Framework<p>
-                <button class="main__btn"><a href="/"></a>Get Started</button>
+                <h2>Quality Improvement Just Got Easier</h2>
+                <p>Your Technology Framework</p>
+                <button class="main__btn"><a href="#services">Get Started</a></button>
             </div>
-            <div class="main_img--conatiner">
-               <img src="/images" alt = "pic" id="main_img"> 
-            </div>
+            <div class="main_img--container">
+               <svg id="main__img" viewBox="0 0 400 300" role="img" aria-label="Analytics dashboard illustration" xmlns="http://www.w3.org/2000/svg">
+                 <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ff8177"/><stop offset="1" stop-color="#b12a5b"/></linearGradient></defs>
+                 <rect x="20" y="20" width="360" height="260" rx="18" fill="#1c1c1c" stroke="#333"/>
+                 <rect x="45" y="45" width="140" height="70" rx="10" fill="#262626"/><text x="60" y="78" fill="#fff" font-size="22" font-weight="700">98.2%</text><text x="60" y="100" fill="#aaa" font-size="11">Quality score</text>
+                 <rect x="215" y="45" width="140" height="70" rx="10" fill="#262626"/><text x="230" y="78" fill="#fff" font-size="22" font-weight="700">-12%</text><text x="230" y="100" fill="#aaa" font-size="11">Readmissions</text>
+                 <polyline points="45,245 95,215 145,228 195,180 245,192 295,150 355,135" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                 <g fill="url(#g)" opacity=".35"><rect x="60" y="200" width="22" height="50"/><rect x="110" y="185" width="22" height="65"/><rect x="160" y="205" width="22" height="45"/><rect x="210" y="170" width="22" height="80"/><rect x="260" y="160" width="22" height="90"/><rect x="310" y="140" width="22" height="110"/></g>
+               </svg>
+</div>
         </div>
      </div>
      <!-- Services Section -->
-      <div class="services">
+      <div class="services" id="services">
         <h1>Systematic Perpetual</h1>
         <div class="services__container">
             <div class="services__card">
                <h2> Move the needle forward in healthcare</h2>
-               <p> A Meaningful qaulity improvement framework</p> 
+               <p> A meaningful quality-improvement framework</p> 
                <button>Get Started</button>
             </div>
             <div class="services__card">
                 <h2> Experience the power behind the framework</h2>
-                <p> A felxible Technology Software Platform</p> 
+                <p> A flexible technology software platform</p> 
                 <button>Get Started</button>
              </div>
         </div>
       </div>
      <!-- Footer Section-->
-      <div class="footer__container">
+      <div class="footer__container" id="footer">
         <div class="footer__links">
             <div class="footer__link--wrapper">
                 <div class="footer__link--items">
                     <h2>Solutions</h2>
-                    <a href="/">Societies and Advocacy</a>
-                    <a href="/">Providers</a>
-                    <a href="/">Payers</a>
-                    <a href="/">Government</a>
+                    <a href="#">Societies and Advocacy</a>
+                    <a href="#">Providers</a>
+                    <a href="#">Payers</a>
+                    <a href="#">Government</a>
                 </div>
                 <div class="footer__link--items">
                     <h2>Company</h2>
-                    <a href="/">Careers</a>
-                    <a href="/">Culture</a>
-                    <a href="/">Our Leadership</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Culture</a>
+                    <a href="#">Our Leadership</a>
                 </div>
                 <div class="footer__link--items">
                     <h2>Industries</h2>
-                    <a href="/">Blog</a>
-                    <a href="/">News</a>
-                    <a href="/">Research</a>
-                    <a href="/">Results</a>
+                    <a href="#">Blog</a>
+                    <a href="#">News</a>
+                    <a href="#">Research</a>
+                    <a href="#">Results</a>
                 </div>
                 <div class="footer__link--items">
                     <h2>Contact</h2>
-                    <a href="/">Contact Us</a>
+                    <a href="#">Contact Us</a>
                 </div>
             </div>
         </div>
